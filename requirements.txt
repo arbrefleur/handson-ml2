@@ -93,7 +93,7 @@ joblib==0.13.2
 
 # May be useful with Pandas for complex "where" clauses (e.g., Pandas
 # tutorial).
-numexpr==2.6.9
+numexpr==2.8.5
 
 # Optional: these libraries can be useful in chapter 3, exercise 4.
 nltk==3.4
