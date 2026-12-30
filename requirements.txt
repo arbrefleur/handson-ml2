@@ -106,6 +106,6 @@ requests==2.22.0
 #nbdime==1.0.5
 
 # Optional: tqdm displays nice progress bars, ipywidgets for tqdm's notebook support
-tqdm==4.31.1
+tqdm==4.66.3
 ipywidgets==7.4.2
 
